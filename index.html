@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <div class="header">
+        <h1 id="title">Weather App</h1>
+        <p id="description">Get real-time weather updates for your city</p>
+    </div>
+
+    <div class="search">
+        <input type="text" placeholder="Enter your city name..." id="city-input">
+        <button id="search-btn">Search</button>
+    </div>
+    <p id="error-message"></p>
+
+    <div class="weather-info">
+        <img id="weather-icon" src="icons/rainy.png" alt="logo of weather">
+        <h2 id="temp">C--</h2>
+        <button id="unit-btn">Switch to F</button>
+        <h3 id="city-name"></h3>
+        <p id="weather-condition"></p>
+
+    </div>
+    <div class="date-time">
+        <h3 id="local-time">--:--:--</h3>
+        <p id="local-date">Loading date...</p>
+    </div>
+
+
+    <div class="weather-detail">
+        <div class="detail-box">
+            <p>Humidity</p>
+            <h3 id="humidity">--%</h3>
+
+        </div>
+        <div class="detail-box">
+            <p>Wind Speed</p>
+            <h3 id="wind-speed">--km/h</h3>
+        </div>
+        <div class="detail-box">
+        <div class="feel-box">
+            <p>Feels Like</p>
+            <h3 id="feels-like">--C</h3>
+        </div>
+    </div>
+    <div class="detail-box">
+        <p>Air Pressure</p>
+        <h3 id="pressure">--hpa</h3>
+    </div>
+    <div class="detail-box">
+        <p>Min / Max</p>
+        <h3 id="min-max">--C</h3>
+
+    </div>
+
+</div>
+
+
+    <script src="script.js"></script>
+    </body>
+</html>
